@@ -83,7 +83,7 @@ FlyCow/
 ./gradlew assembleRelease
 ```
 
-> ⚠️ **注意**：原版集成了 Google Play Games 排行榜/成就功能，对应的 App ID 配置在 `res/values/ids.xml`。当前代码库中该功能已移除，如需重新集成请在 Google Play Console 创建游戏并填入对应 ID。
+
 
 ## 版本历史
 

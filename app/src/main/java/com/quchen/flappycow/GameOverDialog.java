@@ -57,22 +57,41 @@ public class GameOverDialog extends Dialog {
         });
 
         Button reviveButton = (Button) findViewById(R.id.b_revive);
-        reviveButton.setText(game.getResources().getString(R.string.revive_button)
-                            + " " + REVIVE_PRICE * game.numberOfRevive + " "
-                            + game.getResources().getString(R.string.coins));
-        reviveButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                dismiss();
-                game.coins -= REVIVE_PRICE * game.numberOfRevive;
-                saveCoins();
-                game.view.revive();
+
+        // In Level Mode, hide revive button and show "Retry Level" instead
+        if (game.getGameMode() == GameMode.LEVEL) {
+            reviveButton.setText(game.getResources().getString(R.string.retry_level));
+            reviveButton.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    dismiss();
+                    game.finish();
+                    // Restart same level
+                    android.content.Intent intent = new android.content.Intent(game, Game.class);
+                    intent.putExtra("GAME_MODE", GameMode.LEVEL.name());
+                    intent.putExtra("CURRENT_LEVEL", game.getCurrentLevel());
+                    game.startActivity(intent);
+                }
+            });
+        } else {
+            // Infinite Mode - normal revive behavior
+            reviveButton.setText(game.getResources().getString(R.string.revive_button)
+                                + " " + REVIVE_PRICE * game.numberOfRevive + " "
+                                + game.getResources().getString(R.string.coins));
+            reviveButton.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    dismiss();
+                    game.coins -= REVIVE_PRICE * game.numberOfRevive;
+                    saveCoins();
+                    game.view.revive();
+                }
+            });
+            if (game.coins < REVIVE_PRICE * game.numberOfRevive) {
+                reviveButton.setClickable(false);
+            } else {
+                reviveButton.setClickable(true);
             }
-        });
-        if(game.coins < REVIVE_PRICE * game.numberOfRevive){
-            reviveButton.setClickable(false);
-        }else{
-            reviveButton.setClickable(true);
         }
         
         manageScore();

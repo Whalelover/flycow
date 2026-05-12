@@ -28,4 +28,22 @@
     <string name="toast_achievement_bronze">Achievement unlocked: Bronze</string>
     <string name="toast_achievement_silver">Achievement unlocked: Silver</string>
     <string name="toast_achievement_gold">Achievement unlocked: Gold</string>
+    <!-- Dual Mode System -->
+    <string name="infinite_mode">エンドレスモード</string>
+    <string name="level_mode">レベルモード</string>
+    <string name="select_level">レベル選択</string>
+    <string name="back">戻る</string>
+    <string name="high_score_format">ベスト: %1$d</string>
+    <string name="level_number_format">レベル %1$d</string>
+    <string name="level_info_format">レベル %1$d\nベスト: %2$d / 目標: %3$d</string>
+    <string name="difficulty_label">難易度</string>
+    <string name="level_complete_title">レベルクリア！</string>
+    <string name="your_score">あなたのスコア</string>
+    <string name="target_score">目標</string>
+    <string name="next_level">次のレベル</string>
+    <string name="return_home">ホームに戻る</string>
+    <string name="all_levels_complete">全てクリア！</string>
+    <string name="level_indicator">レベル</string>
+    <string name="level_mode_game_over">レベル %1$d 失敗</string>
+    <string name="retry_level">レベルリトライ</string>
 </resources>

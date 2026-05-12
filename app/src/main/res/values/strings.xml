@@ -31,4 +31,34 @@
     <string name="toast_achievement_bronze">Achievement unlocked: Bronze</string>
     <string name="toast_achievement_silver">Achievement unlocked: Silver</string>
     <string name="toast_achievement_gold">Achievement unlocked: Gold</string>
+
+    <!-- Dual Mode System -->
+    <string name="infinite_mode">Infinite Mode</string>
+    <string name="level_mode">Start Level Mode</string>
+    <string name="select_level">Select Level</string>
+    <string name="back">Back</string>
+    <string name="high_score_format">Best: %1$d</string>
+    <string name="level_number_format">Level %1$d</string>
+    <string name="level_info_format">Level %1$d\nBest: %2$d / Target: %3$d</string>
+    <string name="difficulty_label">Difficulty</string>
+
+    <!-- Level Complete Dialog -->
+    <string name="level_complete_title">Level Complete!</string>
+    <string name="your_score">Your Score</string>
+    <string name="target_score">Target</string>
+    <string name="next_level">Next Level</string>
+    <string name="return_home">Return Home</string>
+    <string name="all_levels_complete">All Complete!</string>
+    <string name="level_indicator">Level</string>
+
+    <!-- Game Over Dialog Updates -->
+    <string name="level_mode_game_over">Level %1$d Failed</string>
+    <string name="retry_level">Retry Level</string>
+
+    <!-- Pagination -->
+    <string name="prev_page">Prev</string>
+    <string name="next_page">Next</string>
+    <string name="page_format">Page %1$d / %2$d</string>
+    <string name="levels_range_format">Levels %1$d - %2$d</string>
+    <string name="sound_toggle">Toggle Sound</string>
 </resources>

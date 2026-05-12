@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Main Menu Layout - Dual Mode Selection
+    @author WorkBuddy AI
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash">
+
+    <!-- Top Section: Logo and High Score -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_marginTop="80dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="#FFFFFF"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"/>
+
+        <TextView
+            android:id="@+id/tv_infinite_high_score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/high_score_format"
+            android:textColor="#FFD700"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+
+    <!-- Center Section: Mode Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="40dp">
+
+        <!-- Infinite Mode Button -->
+        <Button
+            android:id="@+id/btn_infinite_mode"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/btn_infinite_mode"
+            android:text="@string/infinite_mode"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <!-- Level Mode Button -->
+        <Button
+            android:id="@+id/btn_level_mode"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/btn_level_mode"
+            android:text="@string/level_mode"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <!-- Sound Toggle Button -->
+        <ImageButton
+            android:id="@+id/btn_sound"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="30dp"
+            android:background="@null"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/sound_toggle"
+            android:src="@drawable/speaker"/>
+
+    </LinearLayout>
+
+    <!-- Bottom Section: Info Button and Medals -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/img_medals"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/socket"/>
+
+        <Button
+            android:id="@+id/btn_about"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@null"
+            android:text="@string/about_button"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</FrameLayout>

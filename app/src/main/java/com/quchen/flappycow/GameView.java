@@ -229,14 +229,67 @@ public class GameView extends SurfaceView{
         }
         frontground.draw(canvas);
         pauseButton.draw(canvas);
-        
-        // Score Text
+
+        // Draw HUD based on game mode
+        drawHUD(canvas);
+    }
+
+    /**
+     * Draws the HUD (Heads-Up Display) based on game mode
+     */
+    private void drawHUD(Canvas canvas) {
         Paint paint = new Paint();
-        paint.setColor(Color.BLACK);
-        paint.setTextSize(getScoreTextMetrics());
-        canvas.drawText(game.getResources().getString(R.string.onscreen_score_text) + " " + game.accomplishmentBox.points
-                        + " / " + game.getResources().getString(R.string.onscreen_coin_text) + " " + game.coins,
-                        0, getScoreTextMetrics(), paint);
+        int textSize = getScoreTextMetrics();
+
+        if (game.getGameMode() == GameMode.LEVEL) {
+            // Level Mode: Show Level Number, Current Score / Target Score
+            String levelText = game.getResources().getString(R.string.level_indicator) + " " + game.getCurrentLevel();
+            String scoreText = game.accomplishmentBox.points + " / " + game.getTargetScore();
+
+            // Draw level number (top left)
+            paint.setColor(Color.WHITE);
+            paint.setTextSize(textSize);
+            paint.setShadowLayer(3, 1, 1, Color.BLACK);
+            canvas.drawText(levelText, 10, textSize + 10, paint);
+
+            // Draw score / target (top center)
+            paint.setTextSize(textSize * 2);
+            paint.setColor(Color.YELLOW);
+            canvas.drawText(scoreText, getWidth() / 2f - paint.measureText(scoreText) / 2, textSize * 2 + 10, paint);
+
+            // Draw progress bar background
+            int barWidth = getWidth() - 40;
+            int barHeight = 15;
+            int barX = 20;
+            int barY = textSize * 2 + 40;
+
+            paint.setColor(Color.DKGRAY);
+            paint.setAlpha(150);
+            canvas.drawRect(barX, barY, barX + barWidth, barY + barHeight, paint);
+
+            // Draw progress bar fill
+            float progress = Math.min((float) game.accomplishmentBox.points / game.getTargetScore(), 1.0f);
+            paint.setColor(Color.GREEN);
+            paint.setAlpha(255);
+            canvas.drawRect(barX, barY, barX + (int) (barWidth * progress), barY + barHeight, paint);
+
+            // Draw coins (bottom right)
+            paint.setColor(Color.WHITE);
+            paint.setTextSize(textSize);
+            paint.setShadowLayer(2, 1, 1, Color.BLACK);
+            canvas.drawText(game.getResources().getString(R.string.onscreen_coin_text) + " " + game.coins,
+                    getWidth() - paint.measureText(game.getResources().getString(R.string.onscreen_coin_text) + " " + game.coins) - 10,
+                    getHeight() - 20, paint);
+
+        } else {
+            // Infinite Mode: Show Score and Coins only
+            paint.setColor(Color.WHITE);
+            paint.setTextSize(textSize);
+            paint.setShadowLayer(3, 1, 1, Color.BLACK);
+            canvas.drawText(game.getResources().getString(R.string.onscreen_score_text) + " " + game.accomplishmentBox.points
+                            + "   " + game.getResources().getString(R.string.onscreen_coin_text) + " " + game.coins,
+                            10, textSize + 10, paint);
+        }
     }
     
     /**

@@ -28,4 +28,22 @@
     <string name="toast_achievement_bronze">Achievement unlocked: Bronze</string>
     <string name="toast_achievement_silver">Achievement unlocked: Silver</string>
     <string name="toast_achievement_gold">Achievement unlocked: Gold</string>
+    <!-- Dual Mode System -->
+    <string name="infinite_mode">Endlos Modus</string>
+    <string name="level_mode">Level Modus starten</string>
+    <string name="select_level">Level auswählen</string>
+    <string name="back">Zurück</string>
+    <string name="high_score_format">Bestzeit: %1$d</string>
+    <string name="level_number_format">Level %1$d</string>
+    <string name="level_info_format">Level %1$d\nBestzeit: %2$d / Ziel: %3$d</string>
+    <string name="difficulty_label">Schwierigkeit</string>
+    <string name="level_complete_title">Level geschafft!</string>
+    <string name="your_score">Deine Punkte</string>
+    <string name="target_score">Ziel</string>
+    <string name="next_level">Nächstes Level</string>
+    <string name="return_home">Zurück zur Startseite</string>
+    <string name="all_levels_complete">Alle geschafft!</string>
+    <string name="level_indicator">Level</string>
+    <string name="level_mode_game_over">Level %1$d fehlgeschlagen</string>
+    <string name="retry_level">Level wiederholen</string>
 </resources>

@@ -1,4 +1,4 @@
-# Flutter Cow
+# Fly Cow
 
 > Flappy Bird 风格的 Android 竖版飞行游戏，使用纯 Java 开发，无外部依赖。
 
@@ -14,7 +14,7 @@
 ## 项目结构
 
 ```
-FlappyCow/
+FlyCow/
 ├── app/src/main/java/com/quchen/flappycow/
 │   ├── MainActivity.java          # 启动界面（闪屏 + 按钮）
 │   ├── Game.java                  # 游戏主 Activity（生命周期、音乐、分数）
@@ -96,10 +96,4 @@ FlappyCow/
 
 本项目采用 [MIT](LICENSE) 开源许可证。
 
-> Nyan Cat 角色版权归 Christopher Torres 所有，背景音乐由 daniwell 混音。
 
-## 作者
-
-**Lars Harmsen (Quchen)**
-- 主页：[0quchen.de](http://0quchen.de)
-- GitHub：[github.com/cubei/FlappyCow](https://github.com/cubei/FlappyCow)

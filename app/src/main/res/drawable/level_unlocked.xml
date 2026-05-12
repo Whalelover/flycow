@@ -10,6 +10,6 @@
         android:endColor="#00f2fe"
         android:angle="135"/>
     <stroke
-        android:width="2dp"
+        android:width="1dp"
         android:color="#FFFFFF"/>
 </shape>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    @author Lars Harmsen
-    Copyright (c) <2014> <Lars Harmsen - Quchen>
+    @author Hezi
+    Copyright (c) <2014> <Hezi - Hezi>
 -->
 
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.quchen.flappycow">
+    package="com.Hezi.flappycow">
 
     <application
         android:allowBackup="true"
@@ -30,7 +30,7 @@
             android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection"
             android:screenOrientation="portrait" >
             <intent-filter>
-                <action android:name="com.quchen.flappycow.Game" />
+                <action android:name="com.Hezi.flappycow.Game" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -40,7 +40,7 @@
             android:label="@string/app_name"
             android:screenOrientation="portrait" >
             <intent-filter>
-                <action android:name="com.quchen.flappycow.About" />
+                <action android:name="com.Hezi.flappycow.About" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -50,7 +50,7 @@
             android:label="@string/app_name"
             android:screenOrientation="portrait" >
             <intent-filter>
-                <action android:name="com.quchen.flappycow.MainMenuActivity" />
+                <action android:name="com.Hezi.flappycow.MainMenuActivity" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -60,7 +60,7 @@
             android:label="@string/app_name"
             android:screenOrientation="portrait" >
             <intent-filter>
-                <action android:name="com.quchen.flappycow.LevelSelectActivity" />
+                <action android:name="com.Hezi.flappycow.LevelSelectActivity" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

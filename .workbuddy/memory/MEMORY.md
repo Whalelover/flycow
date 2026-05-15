@@ -13,7 +13,7 @@ FlappyCow 是一个 Android 平台的飞行射击类游戏，基于 SurfaceView 
 - 新增 GameMode 枚举类
 
 ## 技术架构
-- 包名: com.quchen.flappycow
+- 包名: com.Hezi.flappycow
 - 主界面: MainMenuActivity (重定向自 MainActivity)
 - 游戏核心: Game + GameView (SurfaceView)
 - 关卡进度: LevelManager (SharedPreferences)

@@ -1,4 +1,4 @@
-package com.quchen.flappycow;
+package com.Hezi.flappycow;
 
 import android.content.Context;
 import android.graphics.Bitmap;

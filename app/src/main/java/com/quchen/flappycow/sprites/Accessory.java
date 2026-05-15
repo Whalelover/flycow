@@ -1,10 +1,10 @@
-package com.quchen.flappycow.sprites;
+package com.Hezi.flappycow.sprites;
 
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
 
-import com.quchen.flappycow.Game;
-import com.quchen.flappycow.GameView;
+import com.Hezi.flappycow.Game;
+import com.Hezi.flappycow.GameView;
 
 
 public class Accessory extends Sprite {

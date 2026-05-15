@@ -2,29 +2,29 @@
  * GameView
  * Probably the most important class for the game
  * 
- * @author Lars Harmsen
- * Copyright (c) <2014> <Lars Harmsen - Quchen>
+ * @author Hezi
+ * Copyright (c) <2014> <Hezi - Hezi>
  */
 
-package com.quchen.flappycow;
+package com.Hezi.flappycow;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Timer;
 import java.util.TimerTask;
 
-import com.quchen.flappycow.Game.MyHandler;
-import com.quchen.flappycow.sprites.Background;
-import com.quchen.flappycow.sprites.Coin;
-import com.quchen.flappycow.sprites.Cow;
-import com.quchen.flappycow.sprites.Frontground;
-import com.quchen.flappycow.sprites.NyanCat;
-import com.quchen.flappycow.sprites.Obstacle;
-import com.quchen.flappycow.sprites.PauseButton;
-import com.quchen.flappycow.sprites.PlayableCharacter;
-import com.quchen.flappycow.sprites.PowerUp;
-import com.quchen.flappycow.sprites.Toast;
-import com.quchen.flappycow.sprites.Tutorial;
+import com.Hezi.flappycow.Game.MyHandler;
+import com.Hezi.flappycow.sprites.Background;
+import com.Hezi.flappycow.sprites.Coin;
+import com.Hezi.flappycow.sprites.Cow;
+import com.Hezi.flappycow.sprites.Frontground;
+import com.Hezi.flappycow.sprites.NyanCat;
+import com.Hezi.flappycow.sprites.Obstacle;
+import com.Hezi.flappycow.sprites.PauseButton;
+import com.Hezi.flappycow.sprites.PlayableCharacter;
+import com.Hezi.flappycow.sprites.PowerUp;
+import com.Hezi.flappycow.sprites.Toast;
+import com.Hezi.flappycow.sprites.Tutorial;
 
 import android.content.Context;
 import android.graphics.Canvas;

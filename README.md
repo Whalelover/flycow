@@ -15,7 +15,7 @@
 
 ```
 FlyCow/
-├── app/src/main/java/com/quchen/flappycow/
+├── app/src/main/java/com/Hezi/flappycow/
 │   ├── MainActivity.java          # 启动界面（闪屏 + 按钮）
 │   ├── Game.java                  # 游戏主 Activity（生命周期、音乐、分数）
 │   ├── GameView.java             # 游戏主视图（SurfaceView 循环、碰撞检测）

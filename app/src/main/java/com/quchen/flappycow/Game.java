@@ -2,12 +2,12 @@
  * The Game
  * Supports both Infinite Mode and Level Mode (100 levels)
  *
- * @author Lars Harmsen
- * Copyright (c) <2014> <Lars Harmsen - Quchen>
+ * @author Hezi
+ * Copyright (c) <2014> <Hezi - Hezi>
  * Modified for dual mode system
  */
 
-package com.quchen.flappycow;
+package com.Hezi.flappycow;
 
 import android.content.Intent;
 import android.content.SharedPreferences;

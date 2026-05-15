@@ -1,14 +1,14 @@
 /**
  * The SuperClass of every character that is controlled by the player
  * 
- * @author Lars Harmsen
- * Copyright (c) <2014> <Lars Harmsen - Quchen>
+ * @author Hezi
+ * Copyright (c) <2014> <Hezi - Hezi>
  */
 
-package com.quchen.flappycow.sprites;
+package com.Hezi.flappycow.sprites;
 
-import com.quchen.flappycow.Game;
-import com.quchen.flappycow.GameView;
+import com.Hezi.flappycow.Game;
+import com.Hezi.flappycow.GameView;
 
 public abstract class PlayableCharacter extends Sprite {
     

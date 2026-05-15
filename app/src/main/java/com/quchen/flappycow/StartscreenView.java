@@ -1,10 +1,10 @@
 /**
  * Splashscreen with buttons.
  * 
- * @author Lars Harmsen
- * Copyright (c) <2014> <Lars Harmsen - Quchen>
+ * @author Hezi
+ * Copyright (c) <2014> <Hezi - Hezi>
  */
-package com.quchen.flappycow;
+package com.Hezi.flappycow;
 
 import android.content.Intent;
 import android.graphics.Bitmap;
@@ -123,7 +123,7 @@ public class StartscreenView extends View{
                     && (event.getX() < REGION_PLAY[2] * getWidth())
                     && (event.getY() > REGION_PLAY[1] * getHeight())
                     && (event.getY() < REGION_PLAY[3] * getHeight()) ) {
-                mainActivity.startActivity(new Intent("com.quchen.flappycow.Game"));
+                mainActivity.startActivity(new Intent("com.Hezi.flappycow.Game"));
             } else if(    (event.getX() > REGION_SPEAKER[0] * getWidth())
                     && (event.getX() < REGION_SPEAKER[2] * getWidth())
                     && (event.getY() > REGION_SPEAKER[1] * getHeight())
@@ -133,7 +133,7 @@ public class StartscreenView extends View{
                     && (event.getX() < REGION_INFO[2] * getWidth())
                     && (event.getY() > REGION_INFO[1] * getHeight())
                     && (event.getY() < REGION_INFO[3] * getHeight()) ) {
-                mainActivity.startActivity(new Intent("com.quchen.flappycow.About"));
+                mainActivity.startActivity(new Intent("com.Hezi.flappycow.About"));
             }
         }
         return true;

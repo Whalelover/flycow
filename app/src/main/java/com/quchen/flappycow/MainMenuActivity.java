@@ -5,7 +5,7 @@
  * @author WorkBuddy AI
  * Copyright (c) 2024
  */
-package com.quchen.flappycow;
+package com.Hezi.flappycow;
 
 import android.content.Intent;
 import android.content.SharedPreferences;

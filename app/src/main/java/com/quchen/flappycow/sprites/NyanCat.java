@@ -1,18 +1,18 @@
 /**
  * Nyan Cat character
  * 
- * @author Lars Harmsen
- * Copyright (c) <2014> <Lars Harmsen - Quchen>
+ * @author Hezi
+ * Copyright (c) <2014> <Hezi - Hezi>
  * 
  * Nyan Cat was drawn by Christopher Torres and momo momo remixed the music by daniwell
  */
 
-package com.quchen.flappycow.sprites;
+package com.Hezi.flappycow.sprites;
 
-import com.quchen.flappycow.Game;
-import com.quchen.flappycow.GameView;
-import com.quchen.flappycow.R;
-import com.quchen.flappycow.Util;
+import com.Hezi.flappycow.Game;
+import com.Hezi.flappycow.GameView;
+import com.Hezi.flappycow.R;
+import com.Hezi.flappycow.Util;
 
 import android.graphics.Bitmap;
 import android.graphics.Canvas;

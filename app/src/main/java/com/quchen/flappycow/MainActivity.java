@@ -2,11 +2,11 @@
  * Main Activity / Splashscreen with buttons.
  * Now redirects to MainMenuActivity
  *
- * @author Lars Harmsen
- * Copyright (c) <2014> <Lars Harmsen - Quchen>
+ * @author Hezi
+ * Copyright (c) <2014> <Hezi - Hezi>
  */
 
-package com.quchen.flappycow;
+package com.Hezi.flappycow;
 
 import android.content.Intent;
 import android.os.Bundle;

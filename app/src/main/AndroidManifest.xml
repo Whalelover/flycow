@@ -1,70 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-    @author Hezi
-    Copyright (c) <2014> <Hezi - Hezi>
--->
-
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.Hezi.flappycow">
+    package="com.team17.flappycow"> <application
+    android:allowBackup="true"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:supportsRtl="true"
+    android:theme="@style/Theme.AppCompat.NoActionBar">
 
-    <application
-        android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
+    <activity
+        android:name=".MainActivity"
         android:label="@string/app_name"
-        android:supportsRtl="true"
-        android:theme="@style/Theme.AppCompat.NoActionBar">
-        
-        <activity
-            android:name=".MainActivity"
-            android:label="@string/app_name"
-            android:screenOrientation="portrait" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-        
-        <activity
-            android:name=".Game"
-            android:label="@string/app_name"
-            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection"
-            android:screenOrientation="portrait" >
-            <intent-filter>
-                <action android:name="com.Hezi.flappycow.Game" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-        
-        <activity
-            android:name=".About"
-            android:label="@string/app_name"
-            android:screenOrientation="portrait" >
-            <intent-filter>
-                <action android:name="com.Hezi.flappycow.About" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
+        android:screenOrientation="portrait" >
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
 
-        <activity
-            android:name=".MainMenuActivity"
-            android:label="@string/app_name"
-            android:screenOrientation="portrait" >
-            <intent-filter>
-                <action android:name="com.Hezi.flappycow.MainMenuActivity" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
+    <activity
+        android:name=".Game"
+        android:label="@string/app_name"
+        android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection"
+        android:screenOrientation="portrait" >
+        <intent-filter>
+            <action android:name="com.team17.flappycow.Game" /> <category android:name="android.intent.category.DEFAULT" />
+        </intent-filter>
+    </activity>
 
-        <activity
-            android:name=".LevelSelectActivity"
-            android:label="@string/app_name"
-            android:screenOrientation="portrait" >
-            <intent-filter>
-                <action android:name="com.Hezi.flappycow.LevelSelectActivity" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
+    <activity
+        android:name=".About"
+        android:label="@string/app_name"
+        android:screenOrientation="portrait" >
+        <intent-filter>
+            <action android:name="com.team17.flappycow.About" /> <category android:name="android.intent.category.DEFAULT" />
+        </intent-filter>
+    </activity>
 
-    </application>
+    <activity
+        android:name=".MainMenuActivity"
+        android:label="@string/app_name"
+        android:screenOrientation="portrait" >
+        <intent-filter>
+            <action android:name="com.team17.flappycow.MainMenuActivity" /> <category android:name="android.intent.category.DEFAULT" />
+        </intent-filter>
+    </activity>
+
+    <activity
+        android:name=".LevelSelectActivity"
+        android:label="@string/app_name"
+        android:screenOrientation="portrait" >
+        <intent-filter>
+            <action android:name="com.team17.flappycow.LevelSelectActivity" /> <category android:name="android.intent.category.DEFAULT" />
+        </intent-filter>
+    </activity>
+
+</application>
 
 </manifest>

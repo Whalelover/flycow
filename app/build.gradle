@@ -5,7 +5,7 @@ android {
     buildToolsVersion '28.0.3'
 
     defaultConfig {
-        applicationId "com.Hezi.flappycow"
+        applicationId "com.team17.flappycow"
         minSdkVersion 15
         targetSdkVersion 28
         versionCode 30
